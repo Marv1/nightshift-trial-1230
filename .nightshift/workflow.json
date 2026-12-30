@@ -1,0 +1,5 @@
+{
+  "name": "Essai 1230",
+  "checks": [["python3", "-m", "unittest", "-v"]],
+  "maxCycles": 2
+}
