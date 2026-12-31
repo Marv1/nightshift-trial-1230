@@ -1,6 +1,6 @@
 import unittest
 
-from mathutil import clamp, is_positive, sign
+from mathutil import clamp, is_even, is_positive, sign
 
 
 class ClampTest(unittest.TestCase):
@@ -23,6 +23,15 @@ class IsPositiveTest(unittest.TestCase):
         self.assertIs(is_positive(0.5), True)
         self.assertIs(is_positive(0), False)
         self.assertIs(is_positive(-2.5), False)
+
+
+class IsEvenTest(unittest.TestCase):
+    def test_is_even(self):
+        self.assertIs(is_even(4), True)
+        self.assertIs(is_even(7), False)
+        self.assertIs(is_even(0), True)
+        self.assertIs(is_even(-2), True)
+        self.assertIs(is_even(-3), False)
 
 
 if __name__ == "__main__":
