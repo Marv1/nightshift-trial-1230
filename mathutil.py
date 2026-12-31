@@ -8,3 +8,7 @@ def sign(x):
 
 def is_positive(x):
     return x > 0
+
+
+def is_even(n):
+    return n % 2 == 0
