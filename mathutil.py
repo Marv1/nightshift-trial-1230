@@ -4,3 +4,7 @@ def clamp(x, low, high):
 
 def sign(x):
     return (x > 0) - (x < 0)
+
+
+def is_positive(x):
+    return x > 0
